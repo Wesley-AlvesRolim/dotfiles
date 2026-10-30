@@ -434,3 +434,37 @@ RemovePackage dolphin
 
 AddPackage zoxide # A smarter cd command for your terminal
 
+
+
+# sáb 03 out 2026 11:19:41 -03 - Missing packages
+
+
+RemovePackage github-cli
+RemovePackage wireguard-tools
+
+
+# sáb 03 out 2026 11:19:41 -03 - Missing foreign packages
+
+
+RemovePackage --foreign r8168-dkms
+
+
+# sáb 03 out 2026 11:46:14 -03 - Missing foreign packages
+
+
+RemovePackage --foreign intellij-idea-community-edition-bin
+RemovePackage --foreign webkit2gtk
+
+
+# seg 26 out 2026 23:00:54 -03 - Unknown packages
+
+
+AddPackage device-mapper # Device mapper userspace library and tools
+AddPackage systemd # system and service manager
+
+
+# seg 26 out 2026 23:00:54 -03 - Missing foreign packages
+
+
+RemovePackage --foreign ngrok
+

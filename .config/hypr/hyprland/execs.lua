@@ -13,6 +13,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("foot --server")
 	hl.exec_cmd("~/.local/bin/block_bad_habits.AppImage")
 	hl.exec_cmd("~/.local/bin/wesley-tasks.AppImage --autostart")
+	hl.exec_cmd("~/.local/bin/Wesley-Jobs.AppImage --tray")
 
 	-- Bar, wallpaper
 	hl.exec_cmd("hyprpaper")
