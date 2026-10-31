@@ -92,7 +92,7 @@ hl.config({
 			enabled = true,
 			xray = true,
 			size = 7,
-			vibrancy_darkness = 3.0,
+			vibrancy_darkness = 1.0,
 			passes = 4,
 			vibrancy = 0.1796,
 		},
