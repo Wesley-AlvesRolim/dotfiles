@@ -93,8 +93,8 @@ tooltip label {
 #workspaces {
     background: @Base;
     margin: 6px 3px;
-    padding: 0px 6px;
-    border-radius: 15px;
+    padding: 0 3px;
+    border-radius: 6px;
 }
 
 #workspaces button {
@@ -169,4 +169,32 @@ tooltip label {
 #custom-network.noinet,
 #custom-network.disconnected {
     color: @Red;
+}
+
+#workspaces label {
+    color: @Overlay_0;
+    font-weight: bold;
+    padding: 0 8px;
+    margin: 4px 1px;
+    border-radius: 4px;
+}
+
+#workspaces label.occupied,
+#workspaces label.visible {
+    color: @Text;
+}
+
+#workspaces label.focused {
+    color: @Sapphire;
+    background: @Surface_0;
+}
+
+#workspaces label:hover {
+    color: @Text;
+    background: alpha(@Surface_0, 0.5);
+}
+
+#workspaces label.focused:hover {
+    color: @Sky;
+    background: @Surface_0;
 }
