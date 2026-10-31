@@ -468,3 +468,34 @@ AddPackage systemd # system and service manager
 
 RemovePackage --foreign ngrok
 
+
+
+# sáb 31 out 2026 11:57:11 -03 - Missing foreign packages
+
+
+RemovePackage --foreign mongodb-compass-bin
+RemovePackage --foreign unityhub
+
+
+
+# sáb 31 out 2026 13:05:22 -03 - Missing packages
+
+
+RemovePackage bat
+RemovePackage btop
+RemovePackage docker-compose
+RemovePackage eza
+RemovePackage fd
+RemovePackage fzf
+RemovePackage gdu
+RemovePackage resvg
+RemovePackage yazi
+RemovePackage yt-dlp
+RemovePackage zoxide
+
+
+# sáb 31 out 2026 13:05:22 -03 - Missing foreign packages
+
+
+RemovePackage --foreign jira-cli-git
+

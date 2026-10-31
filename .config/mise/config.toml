@@ -26,6 +26,16 @@ docker-compose = "latest"
 android-sdk = "latest"
 "npm:eas-cli" = "latest"
 github-cli = "latest"
+bat = "latest"
+eza = "latest"
+fd = "latest"
+fzf = "latest"
+gdu = "latest"
+btop = "latest"
+yazi = "latest"
+yt-dlp = "latest"
+resvg = "latest"
+"aqua:ankitpokhrel/jira-cli" = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
