@@ -80,6 +80,11 @@ hl.config({
 		allow_session_lock_restore = true,
 		initial_workspace_tracking = false,
 	},
+
+	render = {
+		cm_auto_hdr = 0, -- never auto-switch monitor to HDR on fullscreen (caused 10-bit popup + washed colors)
+		send_content_type = false, -- don't make the monitor change picture profile per app
+	},
 })
 
 hl.config({
