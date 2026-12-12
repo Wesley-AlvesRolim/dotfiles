@@ -6,7 +6,7 @@ hl.on("hyprland.start", function()
 	-- Apps
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("dunst -conf .config/dunst/dunstrc")
-	hl.exec_cmd("gammastep -c ~/.config/gammastep/gammastep.conf")
+	hl.exec_cmd("hyprsunset")
 	hl.exec_cmd("foot --server")
 	hl.exec_cmd("~/.local/bin/block_bad_habits.AppImage")
 	hl.exec_cmd("~/.local/bin/wesley-tasks.AppImage --autostart")
