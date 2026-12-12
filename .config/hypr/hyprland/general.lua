@@ -161,3 +161,10 @@ hl.animation({ leaf = "workspaces", enabled = true, speed = 2.5, bezier = "softA
 hl.animation({ leaf = "workspaces", enabled = true, speed = 7, bezier = "menu_decel", style = "slidefade 15%" })
 hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 3, bezier = "md3_decel", style = "slidefadevert 15%" })
 hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 3, bezier = "md3_decel", style = "slidevert" })
+
+-- Smart gaps: no gaps/border when a workspace has a single tiled window or a fullscreen one
+hl.workspace_rule({ workspace = "w[tv1]", gaps_in = 0, gaps_out = 0 })
+hl.workspace_rule({ workspace = "f[1]", gaps_in = 0, gaps_out = 0 })
+-- Border removal only for tiled windows, so floating windows keep their border
+hl.window_rule({ match = { float = false, workspace = "w[tv1]" }, border_size = 0 })
+hl.window_rule({ match = { float = false, workspace = "f[1]" }, border_size = 0 })
