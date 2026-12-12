@@ -52,7 +52,7 @@ autoload -Uz compinit && compinit
 # fzf-tab must load after compinit and before plugins that wrap widgets
 zinit light Aloxaf/fzf-tab
 zinit light zdharma-continuum/fast-syntax-highlighting
-zinit ice wait"2" lucid atload"_zsh_autosuggest_start"
+zinit ice wait lucid atload"_zsh_autosuggest_start"
 zinit light zsh-users/zsh-autosuggestions
 
 ### zsh configuration
@@ -60,7 +60,9 @@ HISTFILE="$HOME/.zsh_history"
 SAVEHIST=10000
 HISTSIZE=12000
 
-ZSH_AUTOSUGGEST_STRATEGY=(history completion match_prev_cmd)
+ZSH_AUTOSUGGEST_STRATEGY=(history)
+ZSH_AUTOSUGGEST_MANUAL_REBIND=1    # don't rebind widgets on every prompt
+ZSH_AUTOSUGGEST_BUFFER_MAX_SIZE=40 # skip suggestions for long buffers
 
 # Setopt
 setopt extended_history       # record timestamp of command in HISTFILE
