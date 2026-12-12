@@ -1,4 +1,3 @@
-require("hyprland.lib")
 local var = require("hyprland.variables")
 
 local home_dir = os.getenv("HOME")
