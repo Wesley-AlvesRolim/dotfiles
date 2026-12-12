@@ -6,4 +6,4 @@ hyprctl reload
 
 killall hyprpaper
 
-hyprpaper
+hyprpaper &
