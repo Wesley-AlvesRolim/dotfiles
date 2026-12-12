@@ -68,7 +68,7 @@ hl.config({
 	},
 
 	misc = {
-		vrr = 0,
+		vrr = 2, -- adaptive sync only in fullscreen
 		focus_on_activate = false,
 		animate_manual_resizes = false,
 		animate_mouse_windowdragging = false,
