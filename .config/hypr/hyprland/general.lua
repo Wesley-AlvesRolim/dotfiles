@@ -89,24 +89,10 @@ hl.config({
 
 hl.config({
 	decoration = {
-		rounding = 20,
+		rounding = 6,
 		shadow = {
 			enabled = false,
 		},
-		blur = {
-			enabled = true,
-			xray = true,
-			size = 7,
-			vibrancy_darkness = 1.0,
-			passes = 4,
-			vibrancy = 0.1796,
-		},
-	},
-})
-
-hl.config({
-	decoration = {
-		rounding = 6,
 		blur = {
 			enabled = true,
 			xray = true,
@@ -117,6 +103,8 @@ hl.config({
 			brightness = 2,
 			noise = 0,
 			contrast = 2,
+			vibrancy = 0.1796,
+			vibrancy_darkness = 1.0,
 			popups = true,
 			popups_ignorealpha = 0.6,
 		},
