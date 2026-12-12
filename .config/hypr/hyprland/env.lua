@@ -32,8 +32,6 @@ hl.env(
 	home_dir
 		.. "/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:$XDG_DATA_DIRS"
 )
-hl.env("XDG_MENU_PREFIX", "plasma-")
-hl.env("ILLOGICAL_IMPULSE_VIRTUAL_ENV", home_dir .. "/.local/state/quickshell/.venv")
 
 -- Nvidia
 -- hl.env("LIBVA_DRIVER_NAME", "nvidia")
