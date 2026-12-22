@@ -3,18 +3,16 @@
 window {
   width: 315px;
   height: 194px;
-  background-color: @background;
 }
 
 mainbox {
-  spacing: 15px;
   children: [ "textbox-action-title", "listview" ];
 }
 
 textbox-action-title {
   expand: false;
   padding: 10px;
-  border-radius: 14px;
+  border-radius: @radius-item;
   background-color: @background-alt;
   horizontal-align: 0.5;
 }

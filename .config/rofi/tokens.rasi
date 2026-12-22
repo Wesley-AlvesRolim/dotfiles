@@ -1,0 +1,32 @@
+* {
+  background: #181825;
+  background-translucent: #181825A6;
+  background-alt: #1E1E2E;
+  foreground: #FFFFFF;
+  selected: #9399B2;
+  active: #CDD6F4;
+  urgent: #E06C75;
+
+  font-text: "JetBrainsMonoNL Nerd Font Propo 12";
+  font-icon: "JetBrainsMonoNL Nerd Font Propo 30";
+
+  radius-window: 28px;
+  radius-button: 20px;
+  radius-item: 16px;
+
+  border-width: 2px;
+
+  space-window: 20px;
+  space-button: 15px;
+  margin-section: 12px 0px 0px;
+  space-item: 4px;
+}
+
+* {
+  background-color: transparent;
+  text-color: @foreground;
+  font: @font-text;
+  margin: 0px;
+  padding: 0px;
+  spacing: 0px;
+}

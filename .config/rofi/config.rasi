@@ -13,36 +13,28 @@ configuration {
 }
 
 /*****----- Theme -----*****/
-@import "catppuccin.rasi"
+@import "tokens.rasi"
 
 /*****----- Window -----*****/ 
-* {
-  background-color: transparent;
-  text-color: @foreground;
-  font: "JetBrainsMonoNL Nerd Font Propo 12";
-  margin: 0px;
-  padding: 0px;
-  spacing: 0px;
-}
 
 window {
   location: north;
   anchor:   north;
   y-offset: calc (50% - 180px);
   width:    calc(480px min 25%);
-  border-radius: 28px;
+  border-radius: @radius-window;
   border-color: @selected;
-  border: 2px;
+  border: @border-width;
   background-color: @background-translucent;
 }
 
 mainbox {
-  padding: 20px;
+  padding: @space-window;
 }
 
 inputbar {
   background-color: @background-alt;
-  border-radius: 16px;
+  border-radius: @radius-item;
   padding: 12px 16px;
   spacing: 8px;
   children: [ prompt, entry];
@@ -58,8 +50,8 @@ entry {
 }
 
 message {
-  margin: 12px 0 0;
-  border-radius: 16px;
+  margin: @margin-section;
+  border-radius: @radius-item;
   border-color: @background-alt;
   background-color: @background-alt;
 }
@@ -73,9 +65,9 @@ textbox {
 
 listview {
   background-color: transparent;
-  margin: 12px 0 0;
+  margin: @margin-section;
   lines: 8;
-  spacing: 4px;
+  spacing: @space-item;
   columns: 1;
 	dynamic: true;
 }
@@ -83,7 +75,7 @@ listview {
 element {
   padding: 8px 16px;
   spacing: 8px;
-  border-radius: 16px;
+  border-radius: @radius-item;
 }
 
 element normal active {
@@ -97,7 +89,7 @@ element alternate active {
 element selected normal,
 element selected active {
   background-color: @selected;
-  border-radius: 16px;
+  border-radius: @radius-item;
   text-color: @background;
 }
 

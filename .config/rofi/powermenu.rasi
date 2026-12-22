@@ -2,30 +2,21 @@ configuration {
   show-icons: false;
 }
 
-@import "catppuccin.rasi"
-
-* {
-  background-color: transparent;
-  text-color: @foreground;
-  font: "JetBrainsMonoNL Nerd Font Propo 12";
-  margin: 0px;
-  padding: 0px;
-  spacing: 0px;
-}
+@import "tokens.rasi"
 
 window {
   location: center;
   anchor: center;
   width: 620px;
-  padding: 20px;
-  border: 2px;
-  border-radius: 28px;
+  padding: @space-window;
+  border: @border-width;
+  border-radius: @radius-window;
   border-color: @selected;
   background-color: @background-translucent;
 }
 
 mainbox {
-  spacing: 16px;
+  spacing: @space-button;
   children: [ "message", "listview" ];
 }
 
@@ -36,15 +27,15 @@ textbox {
 listview {
   columns: 5;
   lines: 1;
-  spacing: 15px;
+  spacing: @space-button;
   fixed-columns: true;
   scrollbar: false;
 }
 
 element {
   padding: 28px 0px;
-  border: 2px;
-  border-radius: 20px;
+  border: @border-width;
+  border-radius: @radius-button;
   border-color: transparent;
   background-color: @background-alt;
   cursor: pointer;
@@ -56,7 +47,7 @@ element selected {
 }
 
 element-text {
-  font: "JetBrainsMonoNL Nerd Font Propo 30";
+  font: @font-icon;
   text-color: @foreground;
   horizontal-align: 0.5;
   vertical-align: 0.5;
