@@ -9,6 +9,9 @@ configuration {
   display-clipboard: "";
   drun-display-format: "{name}";
   window-format: "{t}";
+  hover-select: true;
+  me-select-entry: "";
+  me-accept-entry: "MousePrimary";
 }
 
 @theme "themes/list.rasi"
