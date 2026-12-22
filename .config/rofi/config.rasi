@@ -30,22 +30,20 @@ window {
   anchor:   north;
   y-offset: calc (50% - 180px);
   width:    calc(480px min 25%);
-  border-radius: 24px;
-  border-color: @background-alt;
-  border: 4px;
-  background-color: @background-90;
+  border-radius: 28px;
+  border-color: @selected;
+  border: 2px;
+  background-color: @background-translucent;
 }
 
 mainbox {
-  padding: 12px;
+  padding: 20px;
 }
 
 inputbar {
-  background-color: @background;
-  border-color: @background-alt;
-  border: 2px;
+  background-color: @background-alt;
   border-radius: 16px;
-  padding: 8px 16px;
+  padding: 12px 16px;
   spacing: 8px;
   children: [ prompt, entry];
 }
@@ -77,6 +75,7 @@ listview {
   background-color: transparent;
   margin: 12px 0 0;
   lines: 8;
+  spacing: 4px;
   columns: 1;
 	dynamic: true;
 }
@@ -97,10 +96,9 @@ element alternate active {
 
 element selected normal,
 element selected active {
-  border-color: @selected;
-  border: 2px;
+  background-color: @selected;
   border-radius: 16px;
-  text-color: @foreground;
+  text-color: @background;
 }
 
 element-icon {
