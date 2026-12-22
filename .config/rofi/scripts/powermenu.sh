@@ -39,7 +39,7 @@ is_confirmed() {
 case "$(choose_action)" in
 	"$lock_icon") hyprlock ;;
 	"$suspend_icon") is_confirmed "$suspend_icon" Suspend && systemctl suspend ;;
-	"$logout_icon") is_confirmed "$logout_icon" Logout && hyprctl dispatch exit ;;
+	"$logout_icon") is_confirmed "$logout_icon" Logout && hyprctl dispatch 'hl.dsp.exit()' ;;
 	"$reboot_icon") is_confirmed "$reboot_icon" Reboot && systemctl reboot ;;
 	"$shutdown_icon") is_confirmed "$shutdown_icon" Shutdown && systemctl poweroff ;;
 esac
