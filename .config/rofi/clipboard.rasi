@@ -1,0 +1,31 @@
+@import "config.rasi"
+
+window {
+  width: calc(978px min 90%);
+}
+
+mainbox {
+  orientation: horizontal;
+  spacing: @space-window;
+  children: [ "search-and-list", "icon-current-entry" ];
+}
+
+search-and-list {
+  orientation: vertical;
+  children: [ "inputbar", "listview" ];
+}
+
+element {
+  padding: 13px 16px 14px;
+  children: [ "element-text" ];
+}
+
+icon-current-entry {
+  expand: false;
+  size: 454px;
+  padding: 12px;
+  border-radius: @radius-item;
+  background-color: @background-alt;
+  horizontal-align: 0.5;
+  vertical-align: 0.5;
+}
