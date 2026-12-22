@@ -1,4 +1,4 @@
-@import "config.rasi"
+@import "list.rasi"
 
 window {
   width: calc(978px min 90%);

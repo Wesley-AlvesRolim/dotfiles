@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 
 rofi_dir="$HOME/.config/rofi"
-tokens_file="$rofi_dir/tokens.rasi"
-text_to_svg_script="$rofi_dir/text-to-svg.awk"
+colors_file="$rofi_dir/themes/catppuccin.rasi"
+tokens_file="$rofi_dir/themes/tokens.rasi"
+text_to_svg_script="$rofi_dir/scripts/text-to-svg.awk"
 previews_dir="${XDG_RUNTIME_DIR:-$HOME/.cache}/cliphist-previews"
 image_pattern='^\[\[ binary data .+ (png|jpe?g|webp|gif|bmp|tiff?) ([0-9]+x[0-9]+) \]\]$'
 max_preview_bytes=8000
@@ -14,13 +15,17 @@ decode_entry() {
     cliphist decode <<<"$1"
 }
 
-design_token() {
-    sed -nE "s/^ *$1: *\"?([^\";]+)\"?;.*/\1/p" "$tokens_file"
+theme_value() {
+    local name="$1" file="$2"
+    sed -nE "s/^ *$name: *\"?([^\";]+)\"?;.*/\1/p" "$file"
 }
 
 is_up_to_date() {
     local preview="$1"
-    [[ -s "$preview" && "$preview" -nt "$tokens_file" && "$preview" -nt "$text_to_svg_script" ]]
+    [[ -s "$preview" &&
+        "$preview" -nt "$colors_file" &&
+        "$preview" -nt "$tokens_file" &&
+        "$preview" -nt "$text_to_svg_script" ]]
 }
 
 draw_text() {
@@ -44,8 +49,8 @@ list_entries() {
     local id content entry preview
     local -A current_previews=()
     local text_color font_family
-    text_color="$(design_token foreground)"
-    font_family="$(design_token font-text)"
+    text_color="$(theme_value foreground "$colors_file")"
+    font_family="$(theme_value font-text "$tokens_file")"
     font_family="${font_family% *}"
 
     mkdir -p -m 700 "$previews_dir"

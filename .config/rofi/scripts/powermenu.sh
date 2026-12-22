@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-theme="$HOME/.config/rofi/powermenu.rasi"
-confirm_theme="$HOME/.config/rofi/powermenu-confirm.rasi"
+theme="$HOME/.config/rofi/themes/powermenu.rasi"
+confirm_theme="$HOME/.config/rofi/themes/powermenu-confirm.rasi"
 
 shutdown_icon=''
 reboot_icon=''

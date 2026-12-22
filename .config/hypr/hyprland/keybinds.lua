@@ -114,24 +114,24 @@ end)
 --  █▀▄ ▄▀▄ █▀ █
 --  █▀▄ ▀▄▀ █▀ █
 
-local rofi_dir = home_dir .. "/.config/rofi"
+local rofi_scripts_dir = home_dir .. "/.config/rofi/scripts"
 hl.bind("SUPER + SUPER_L", function()
-	exec(rofi_dir .. "/launcher.sh")
+	exec(rofi_scripts_dir .. "/launcher.sh")
 end, { release = true })
 hl.bind("SUPER + SUPER_R", function()
-	exec(rofi_dir .. "/launcher.sh")
+	exec(rofi_scripts_dir .. "/launcher.sh")
 end, { release = true })
 hl.bind("SUPER + X", function()
-	exec(rofi_dir .. "/powermenu.sh")
+	exec(rofi_scripts_dir .. "/powermenu.sh")
 end)
 hl.bind("SUPER + V", function()
-	exec(rofi_dir .. "/clipboard.sh")
+	exec(rofi_scripts_dir .. "/clipboard.sh")
 end)
 hl.bind("SUPER + SHIFT + E", function()
-	exec(rofi_dir .. "/emoji.sh")
+	exec(rofi_scripts_dir .. "/emoji.sh")
 end)
 hl.bind("SUPER + SHIFT + Space", function()
-	exec(rofi_dir .. "/emoji.sh")
+	exec(rofi_scripts_dir .. "/emoji.sh")
 end)
 
 -- Screenshot
