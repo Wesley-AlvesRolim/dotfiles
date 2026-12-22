@@ -22,7 +22,7 @@ choose_action() {
 		searchable_option "$logout_icon" logout
 		searchable_option "$reboot_icon" reboot
 		searchable_option "$shutdown_icon" shutdown
-	} | rofi -dmenu -i -no-custom -theme "$theme" \
+	} | rofi -replace -dmenu -i -no-custom -theme "$theme" \
 		-theme-str 'mainbox {children: [ "listview" ];}'
 }
 
@@ -31,7 +31,7 @@ is_confirmed() {
 	answer="$({
 		searchable_option "$yes_icon" yes
 		searchable_option "$no_icon" no
-	} | rofi -dmenu -i -no-custom -theme "$confirm_theme" \
+	} | rofi -replace -dmenu -i -no-custom -theme "$confirm_theme" \
 		-theme-str "textbox-action-title {content: \"$action_icon  $action_name?\";}")"
 	[[ "$answer" == "$yes_icon" ]]
 }
